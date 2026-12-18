@@ -15,4 +15,4 @@ Página web que consome a API pública de localidades do IBGE usando `fetch()` p
 - Tratamento de erro na requisição
 
 ## Autor
-Kaio Moraes Silva — IFMG Campus Ibirité
+Kaio Moraes Silva — IFMG Campus Ibirité https://atv4portifoliokaio.netlify.app/
